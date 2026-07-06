@@ -1,5 +1,7 @@
 This is a small product discovery interface built with React + Vite. It allows users to search and browse a dataset of ~4,000 home goods products through a fast, client-side search experience.
 
+**Built within a ~1 hour time box as specified in the assignment**
+
 **What I built**
 A single-page application that:
 - Fetches a remote product dataset
